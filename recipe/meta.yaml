@@ -3,7 +3,7 @@
 
 package:
   name: r-elitism
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 20a32d1f80fabf7981e7c38476a2bb4662c4f3ac362a448843395a3b24fbf8aa
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
